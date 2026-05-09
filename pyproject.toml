@@ -1,0 +1,12 @@
+[tool.poetry]
+name = "story-hub"
+version = "1.0.0"
+description = "A personal movie and story sharing website built with Django and SQLite"
+authors = ["Zachary"]
+
+[tool.poetry.dependencies]
+python = ">=3.8"
+django = ">=4.2.4"
+
+[tool.poetry.scripts]
+start = "python main.py runserver"
